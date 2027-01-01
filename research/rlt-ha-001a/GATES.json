@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "stage": "RLT-HA-001A",
+  "gates": [
+    {
+      "id": "HA-A01",
+      "title": "Identity and provenance",
+      "criterion": "Recheck all Git pins/blobs, actual PDF bytes and edition, issue text digests; verify one catalog row, metadata and modules; record changes without substituting a new input.",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "HA-A02",
+      "title": "Human source reading",
+      "criterion": "Dan personally records the exact claim, assumptions, surrounding construction and his own explanation before reveal; disclose prior exposure, AI assistance and uncertainty. Seal dated reading. No AI-written answer counts.",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "HA-A03",
+      "title": "Report and guide correspondence",
+      "criterion": "After A02 sealed, compare the issue body, guide summary and detailed note as separate records with the cited passage. Record supported/partial/disputed/inconclusive with specific reason and scope.",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "HA-A04",
+      "title": "Formal statement correspondence",
+      "criterion": "Inspect pinned metadata, actual HASpec definition, HABook theorem and provider, transitive definitions and elaborated types. Compare each hypothesis, universe, quantifier and conclusion with original and proposed correction separately. Record exact/specialized/conditional/derived/missing; do not equate compile with source fidelity.",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "HA-A05",
+      "title": "Native Lean replay",
+      "criterion": "Use disposable checkout of the pinned base, Lean 4.36.0, exact locked dependencies and targeted imports. Warning-fatal build, capture actual declaration identities, fully elaborated types and declaration-specific axiom audit. Target and implementation correspondence is checked; no general build or verified-coverage claim.",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "HA-A06",
+      "title": "Independent checker replay",
+      "criterion": "Export the named proof and its closure with genuine pinned exporter, record declaration inventory, header, all transitive dependencies, exact export digest and checker binaries. Reconcile per-declaration outcomes, axiom types/identities and closure. Native and independent engines may disagree. No silent relaxed acceptance, no header rewrite; unsupported or unclosed scope stays explicit.",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "HA-A07",
+      "title": "Controls and evidence seal",
+      "criterion": "Execute the registered controls only on disposable copies; distinguish malformed input, intentional rejection, unsupported and erroneous acceptance. Seal all inputs, command lines, logs, exit statuses, outputs and full reports with SHA-256, then independent reviewer checks scope and artifacts.",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "HA-A08",
+      "title": "Assessment and outreach gate",
+      "criterion": "Write limited claim-level disposition, distinguish source issue verdict, Lean correspondence, native replay and independent checker replay. Obtain named independent reviewer and separate owner approval before any upstream comment/credit/PR. No author contact or code changes under 001A.",
+      "status": "NOT_RUN"
+    }
+  ],
+  "controls": [
+    {
+      "id": "C01",
+      "input": "unmodified genuine target export and native proof, after identity check",
+      "expected": "native acceptance if it is a valid existing proof; independent acceptance required for independent PASS, otherwise record actual rejection or unsupported"
+    },
+    {
+      "id": "C02",
+      "input": "same disposable native fixture with an ill-typed proof witness",
+      "expected": "native nonzero with type-error diagnostic; a genuine export cannot be created from it"
+    },
+    {
+      "id": "C03",
+      "input": "well-formed independent export control with invalid proof term, existing expression references",
+      "expected": "proof rejection; malformed input exit is not a proof rejection"
+    },
+    {
+      "id": "C04",
+      "input": "well-typed proof in isolated fixture using a fresh nonallowed axiom",
+      "expected": "policy refusal by authorized-axiom closure check; a kernel may legitimately typecheck the axiom"
+    },
+    {
+      "id": "C05",
+      "input": "same-name axiom with counterfeit type in disposable verifier fixture",
+      "expected": "identity/closure refusal; name-only acceptance is a control failure, not proof validity"
+    },
+    {
+      "id": "C06",
+      "input": "valid proof of a distinct proposition (e.g. stronger/weaker hypothesis or changed conclusion), frozen comparison target unchanged",
+      "expected": "target/statement comparison refusal when definitional inequality established; native validity alone is expected and insufficient"
+    },
+    {
+      "id": "C07",
+      "input": "one missing dependency or wrong export/toolchain header",
+      "expected": "input/provenance admission refusal or BLOCKED before proof acceptance; never rewrite header"
+    },
+    {
+      "id": "C08",
+      "input": "altered evidence file after sealing, in disposable copy",
+      "expected": "manifest verification refusal"
+    }
+  ],
+  "execution_manifest_status": "NOT_RUN; exact fixtures and binaries frozen prospectively in addendum before machine execution",
+  "resource_ceiling": {
+    "lean_threads": 2,
+    "process_group_ram_gib": 8,
+    "per_command_minutes": 30,
+    "total_compute_minutes": 90,
+    "maximum_new_scratch_gib": 20,
+    "initial_free_disk_min_gib": 35,
+    "reserve_gib": 15
+  },
+  "overall": "NOT_RUN"
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "stage": "RLT-HA-001A",
+  "date": "2027-01-01",
+  "state": "REGISTERED; EXECUTION_NOT_AUTHORIZED",
+  "base": {
+    "repo": "thinkthoughts/higher-algebra",
+    "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+    "tree": "15ea1fe60a3c1ea7aef7242acfb8d9f690e36929",
+    "upstream": "higher-category-formalization/higher-algebra",
+    "upstream_main_observed": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a"
+  },
+  "source": {
+    "author": "Jacob Lurie",
+    "title": "Higher Algebra",
+    "edition": "2017-09-18",
+    "url": "https://www.math.ias.edu/~lurie/papers/HA.pdf",
+    "printed_page": 245,
+    "ref": "2.3.1.7",
+    "kind": "corollary",
+    "module_suffix": "Ch02.S03.S01.I007",
+    "pdf_sha256": null,
+    "pdf_identity_gate": "Before reading, obtain the cited edition, hash the actual bytes, confirm edition/page; stop if unavailable."
+  },
+  "issue": {
+    "url": "https://github.com/higher-category-formalization/synthetic-and-analytic-higher-categories/issues/4442",
+    "number": 4442,
+    "updated_at": "2026-12-26T10:02:06Z",
+    "comments": 0,
+    "state": "open",
+    "title_sha256": "f116218adb7cfced067c614552193555238ff890172da199b7cc9ebbd9132f58",
+    "body_sha256": "51d0a419ac1c92f43cf011f79f0fa3c1cd67a84af88fa1d3b7e62a93a5b9655c",
+    "encoding": "UTF-8, exact API string; no trailing newline added",
+    "body_snapshot_retained": false,
+    "on_digest_change": "BLOCKED for frozen comparison; seek archived version or register amendment before new comparison"
+  },
+  "inputs": [
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "AGENTS.md",
+      "git_blob_sha1": "b53d85bcc16eef9ba5784dd4ac1ec8728f925c6a"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "docs/scope-decisions.csv",
+      "git_blob_sha1": "1505e3294fc140a543697dec65fa299392a7cb04"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "docs/reviews.md",
+      "git_blob_sha1": "850b8c88b828a3c8bb921691bf9400e219156570"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "docs/correspondence.md",
+      "git_blob_sha1": "7d16b9244bdcc2ff17ec42b20275a7690574890c"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "lake-manifest.json",
+      "git_blob_sha1": "e0c5c8ff72da61252152705c58c484a261a5dae5"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "lean-toolchain",
+      "git_blob_sha1": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "catalog/items.csv",
+      "git_blob_sha1": "cd34c496df8cac0429cb90a440cdee77d3a98150"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "catalog/edges.csv",
+      "git_blob_sha1": "59957187d71d66e0c6ab0dbe731b35250468f31f"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "metadata/2.3.1.7.json",
+      "git_blob_sha1": "373c8eb72e0a9ecf39990d67dc04914c6b3ca404"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "HASpec/Ch02/S03/S01/I007.lean",
+      "git_blob_sha1": "feffcdf947e0ff2d86e31e11ce18b93c8af7fb25"
+    },
+    {
+      "repository": "thinkthoughts/higher-algebra",
+      "commit": "ee4b1374390ea66988f0f8821793f05d5fcaeb3a",
+      "path": "HABook/Ch02/S03/S01/I007.lean",
+      "git_blob_sha1": "0fd0917b8505cdff8493d2d9d052649b93d1c9db"
+    },
+    {
+      "repository": "higher-category-formalization/.github",
+      "commit": "c722ed3d1bf66baf367dbe6fe934555c20ba4afa",
+      "path": "profile/REVIEW-HA.md",
+      "git_blob_sha1": "7f40f0ecf088253c4f2d42fa02363a4b2dc57574"
+    },
+    {
+      "repository": "higher-category-formalization/.github",
+      "commit": "c722ed3d1bf66baf367dbe6fe934555c20ba4afa",
+      "path": "data/entries/ha/2.3.1.7.md",
+      "git_blob_sha1": "71b707723c815ac1485d1ee70f4bb88e786edc0c"
+    },
+    {
+      "repository": "higher-category-formalization/.github",
+      "commit": "c722ed3d1bf66baf367dbe6fe934555c20ba4afa",
+      "path": "profile/finding/ha.md",
+      "git_blob_sha1": "7634cd95b77fb397b3b534b671694c860b82380a"
+    },
+    {
+      "repository": "thinkthoughts/rlt-fro",
+      "commit": "b3be01e207a858449a0358b60bc7dca963484327",
+      "path": "RLT-HCF/REPORT.md",
+      "git_blob_sha1": "ca14f5f29394a864eb3d1ce72179ca3b1522cbd8"
+    }
+  ],
+  "dependency_pins": [
+    {
+      "name": "HigherToposTheory",
+      "url": "https://github.com/higher-category-formalization/higher-topos-theory.git",
+      "rev": "4d9f02a3e067a81d4ee297dd304b4a8c05ef37fe"
+    },
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+    },
+    {
+      "name": "«lean-formalizations»",
+      "url": "https://github.com/higher-category-formalization/lean-formalizations.git",
+      "rev": "add9228c0df77a23adcc9653d123929c556bdde1"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "50810f72af7618bee62fe9800dc26e806c188703"
+    }
+  ],
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "roles": {
+    "human_reader": "Dan Hawkley",
+    "assistant": "AI-assisted registration and verification support; not a fresh blind reviewer",
+    "independent_reviewer": "UNASSIGNED; separately approve reviewer and record independence"
+  },
+  "scope_decisions": {
+    "exact_ref_matches": 0,
+    "catalog_exact_ref_matches": 1,
+    "metadata_and_modules": "present; contents intentionally not evaluated before H01",
+    "hub_track_29": "open; Lean active",
+    "hub_track_30": "open; Rzk library pause",
+    "scope_notes": "No work claim or upstream mutation; check live decisions again after reading and before execution."
+  }
+}
